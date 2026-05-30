@@ -11,7 +11,6 @@
 | Site | Description |
 |------|-------------|
 | [enthropicdata.com](https://www.enthropicdata.com) | Enthropic Data LLC — GEO, data solutions & automation |
-| [dotydata.com](https://www.dotydata.com) | Generative Engine Optimization services |
 | [fdsrch.com](https://www.fdsrch.com) | Food search platform with ingredient analysis |
 | [doesitaddup.com](https://www.doesitaddup.com) | 59 free calculators for money, health & everyday life |
 | [smbaiguy.com](https://www.smbaiguy.com) | AI tools and guidance for small businesses |
