@@ -1,24 +1,29 @@
 # David Brown
 
-**Senior IT Systems Analyst · Data Engineer · Founder @ [Enthropic Data LLC](https://www.enthropicdata.com)**
+**Senior IT Systems Analyst · Data Engineer · Founder @ [Enthropic Data LLC](https://github.com/Enthropic-Data-LLC)**
 
-20+ years in regulated industries — IT systems, data infrastructure, AI automation, and custom software development.
+20+ years in regulated industries — IT systems, data infrastructure, AI automation, and custom software development. Based in Weddington, NC.
 
 ---
 
-### 🌐 Sites & Projects
+### 🌐 Products
 
 | Site | Description |
 |------|-------------|
-| [enthropicdata.com](https://www.enthropicdata.com) | Enthropic Data LLC — GEO, data solutions & automation |
-| [fdsrch.com](https://www.fdsrch.com) | Food search platform with ingredient analysis |
-| [doesitaddup.com](https://www.doesitaddup.com) | 59 free calculators for money, health & everyday life |
-| [smbaiguy.com](https://www.smbaiguy.com) | AI tools and guidance for small businesses |
+| [smbaiguy.com](https://smbaiguy.com) | SAIG — AI readiness tools and guidance for small businesses |
+| [cellulardefense.net](https://cellulardefense.net) | Cellular Defense — zero-knowledge encrypted documents |
+| [custodytap.com](https://custodytap.com) | CustodyTap — NFC chain-of-custody tracking |
+| [doesitaddup.com](https://www.doesitaddup.com) | 97 free calculators for money, health & everyday life |
+| [enthropicdata.com](https://www.enthropicdata.com) | Enthropic Data LLC |
 
 ---
 
-### 🔧 Currently Building
+### 🔧 Open source
 
-- **Autonomous AI Pipeline** — fleet of Raspberry Pis running 30-min dev sprints 24/7 → [see it live](https://www.enthropicdata.com/projects/agent-pipeline/)
-- **Veriflow** — GRC platform for CMMC 2.0 / NIST 800-171 compliance
-- **TradeView** — open-source trading platform (Godot 4 + FastAPI + ML signals)
+- [cyd-canvas](https://github.com/sohocs509/cyd-canvas) — push JSON to a tiny ESP32 touchscreen
+- [tradeview](https://github.com/sohocs509/tradeview) — open-source trading platform (Godot 4 + FastAPI)
+- [that-they-might-have-joy](https://github.com/sohocs509/that-they-might-have-joy) — axioms, theorems and corollaries of joy from the scriptures
+
+---
+
+📫 [sohocs509@gmail.com](mailto:sohocs509@gmail.com)
